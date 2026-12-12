@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="MD Tamim GitHub Banner">
+</p>
+
+
+
 # Hi there, I'm MD Tamim 👋
 
 I'm passionate about technology, digital innovation, and turning creative ideas into useful digital experiences.
