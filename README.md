@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="MD Tamim GitHub Banner">
+  <img src="https://raw.githubusercontent.com/mdtamimverse/mdtamimverse/main/assets/banner.png" width="100%" alt="MD Tamim GitHub Banner">
 </p>
 
 
