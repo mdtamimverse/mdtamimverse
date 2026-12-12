@@ -17,13 +17,4 @@ To turn ideas into meaningful digital products that make a difference.
 **Building ideas. Exploring technology. Creating impact.**
 
 
-### 📊 GitHub Overview
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/mdtamimverse?label=Followers&style=for-the-badge" />
-  <img src="https://img.shields.io/github/stars/mdtamimverse?style=for-the-badge&label=Stars" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdtamimverse&show_icons=true&include_all_commits=true&hide_border=true" alt="GitHub Stats" />
-</p>
