@@ -1,7 +1,7 @@
 ![MD Tamim Banner](https://raw.githubusercontent.com/mdtamimverse/mdtamimverse/main/banner.png)
 
 
-# Hi there, I'm MD Tamim 👋
+# Hi there, I'm MD Tamim Ahmed 👋
 
 I'm passionate about technology, digital innovation, and turning creative ideas into useful digital experiences.
 
